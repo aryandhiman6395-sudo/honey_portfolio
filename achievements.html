@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=10">
 
 <style>
 /* ===================================
@@ -547,6 +547,29 @@ body.measurements-page {
     transition: none;
   }
 }
+/* MOBILE — FIX PHOTO TO BODY MEASUREMENTS GAP */
+@media screen and (max-width: 600px) {
+
+  .measurement-profile {
+    padding-top: 35px !important;
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+  }
+
+  .measurement-visual {
+    height: 340px !important;
+    min-height: 340px !important;
+  }
+
+  .measurement-profile + .body-measurement-section {
+    margin-top: -170px !important;
+    padding-top: 20px !important;
+    position: relative !important;
+    top: 0 !important;
+  }
+
+}
+
 </style>
 </head>
 
@@ -576,42 +599,48 @@ body.measurements-page {
     <p class="subtitle">Measurements &amp; Professional Details</p>
   </section>
 
-  <section class="measurement-profile">
 
-    <div class="measurement-visual measure-reveal">
-      <img src="hero-model.png" alt="Himesh Gautam full model photograph">
-    </div>
+<section class="measurement-profile">
 
-    <div class="measurement-details measure-reveal">
+  <!-- MODEL PHOTO -->
+  <div class="measurement-visual measure-reveal">
+  <img
+    src="assets\images\honey.png"
+    alt="Himesh Gautam model photograph">
+</div>
 
-      <h2 class="profile-name">Himesh<br>Gautam.</h2>
+  <!-- MODEL DETAILS -->
+  <div class="measurement-details measure-reveal">
 
-      <div class="primary-measurements">
+    <h2 class="profile-name">Himesh<br>Gautam.</h2>
 
-        <div class="primary-item">
-          <span>Height</span>
-          <strong>180<small>cm</small></strong>
-        </div>
+    <div class="primary-measurements">
 
-        <div class="primary-item">
-          <span>Weight</span>
-          <strong>74<small>kg</small></strong>
-        </div>
-
-        <div class="primary-item">
-          <span>Age</span>
-          <strong>22</strong>
-        </div>
-
-        <div class="primary-item">
-          <span>Build</span>
-          <strong>--</strong>
-        </div>
-
+      <div class="primary-item">
+        <span>Height</span>
+        <strong>180<small>cm</small></strong>
       </div>
-    </div>
 
-  </section>
+      <div class="primary-item">
+        <span>Weight</span>
+        <strong>74<small>kg</small></strong>
+      </div>
+
+      <div class="primary-item">
+        <span>Age</span>
+        <strong>22</strong>
+      </div>
+
+      <div class="primary-item">
+        <span>Build</span>
+        <strong>--</strong>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
 
   <section class="body-measurement-section measure-reveal">
 
