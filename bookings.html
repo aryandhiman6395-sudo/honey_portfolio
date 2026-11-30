@@ -1,44 +1,356 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f8f7f4">
-  <title>Bookings | Model Portfolio</title>
+
+  <title>Bookings | Himesh Gautam</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  
+
+<link rel="stylesheet" href="style.css?v=10">
 </head>
+
 <body>
+
   <div class="page-noise"></div>
+
+  <!-- HEADER -->
   <header class="site-header">
-  <a class="brand" href="index.html">H<span>G</span></a>
-  <nav class="main-nav" aria-label="Main navigation">
-    <a href="index.html" data-page="index.html">Home</a>
-    <a href="photos.html" data-page="photos.html">Photos</a>
-    <a href="runway.html" data-page="runway.html">Runway</a>
-    <a href="achievements.html" data-page="achievements.html">Measurements</a>
-    <a href="bookings.html" data-page="bookings.html">Bookings</a>
-  </nav>
-  <a class="header-cta" href="bookings.html">Let's work <span>↗</span></a>
-</header>
-  <main>
-    
-<section class="booking-page">
-  <div class="booking-glow"></div>
-  <div class="booking-content reveal">
-    <p class="eyebrow">Bookings / 04</p><h1>Let's create<br><em>something iconic.</em></h1>
-    <p>For runway shows, editorials, campaigns, collaborations and other enquiries.</p>
-    <a class="pill-button light-button" href="mailto:hello@example.com?subject=Fashion%20Portfolio%20Booking">Start a conversation <span>↗</span></a>
-    <div class="booking-details"><span>EMAIL</span><a href="mailto:hello@example.com">hello@example.com</a><span>INSTAGRAM</span><a href="https://instagram.com/" target="_blank" rel="noreferrer">@yourhandle ↗</a></div>
-  </div>
-  <div class="booking-side">AVAILABLE FOR SELECT PROJECTS · 2026</div>
-</section>
+
+    <a class="brand" href="index.html">H<span>G</span></a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html" data-page="index.html">Home</a>
+      <a href="photos.html" data-page="photos.html">Photos</a>
+      <a href="runway.html" data-page="runway.html">Runway</a>
+      <a href="achievements.html" data-page="achievements.html">Measurements</a>
+      <a href="bookings.html" data-page="bookings.html">Bookings</a>
+    </nav>
+
+    <a class="header-cta" href="bookings.html">
+      Let's work <span>↗</span>
+    </a>
+
+  </header>
+
+
+  <!-- MAIN BOOKING SECTION -->
+  <main class="premium-booking">
+
+    <div class="booking-intro">
+      <span>HIMESH GAUTAM / 04</span>
+      <p>LET'S CREATE SOMETHING MEMORABLE</p>
+    </div>
+
+
+    <section class="booking-card">
+
+      <!-- FORM SIDE -->
+      <div class="booking-card-form">
+
+        <div class="booking-card-heading">
+
+          <span class="booking-kicker">GET IN TOUCH WITH ME</span>
+
+          <h1>
+            Let's make<br>
+            <em>it happen.</em>
+          </h1>
+
+          <p>
+            Tell me a little about your project. I'll get back to you soon.
+          </p>
+
+        </div>
+
+
+        <!-- WEB3FORMS -->
+        <form id="customBookingForm">
+
+          <!-- Web3Forms configuration -->
+          <input
+            type="hidden"
+            name="access_key"
+            value="a28ad178-c277-4ee7-8993-46322a2fe12b">
+
+          <input
+            type="hidden"
+            name="subject"
+            value="New Booking Enquiry - Himesh Gautam">
+
+          <input
+            type="hidden"
+            name="from_name"
+            value="Himesh Gautam Portfolio">
+
+          <input
+            type="checkbox"
+            name="botcheck"
+            style="display:none">
+
+
+          <div class="booking-fields">
+
+            <!-- NAME -->
+            <div class="booking-field">
+
+              <label for="bookingName">FULL NAME</label>
+
+              <input
+                id="bookingName"
+                type="text"
+                name="name"
+                placeholder="Your full name"
+                autocomplete="name"
+                required>
+
+            </div>
+
+
+            <!-- EMAIL -->
+            <div class="booking-field">
+
+              <label for="bookingEmail">EMAIL ADDRESS</label>
+
+              <input
+                id="bookingEmail"
+                type="email"
+                name="email"
+                placeholder="Your email"
+                autocomplete="email"
+                required>
+
+            </div>
+
+
+            <!-- ADDRESS -->
+            <div class="booking-field booking-full">
+
+              <label for="bookingAddress">ADDRESS</label>
+
+              <input
+                id="bookingAddress"
+                type="text"
+                name="address"
+                placeholder="Your city / complete address"
+                autocomplete="street-address"
+                required>
+
+            </div>
+
+
+            <!-- PHONE -->
+            <div class="booking-field booking-full">
+
+              <label for="bookingPhone">PHONE NUMBER</label>
+
+              <input
+                id="bookingPhone"
+                type="tel"
+                name="phone"
+                placeholder="Your mobile number"
+                autocomplete="tel"
+                pattern="[0-9+\-\s()]{7,20}"
+                required>
+
+            </div>
+
+
+            <!-- CATEGORY -->
+            <div class="booking-field booking-full">
+
+              <label for="bookingCategory">SELECT CATEGORY</label>
+
+              <select
+                id="bookingCategory"
+                name="category"
+                required>
+
+                <option value="" disabled selected>
+                  Select your requirement
+                </option>
+
+                <option value="Brand Promotion">
+                  Brand Promotion
+                </option>
+
+                <option value="Runaway">
+                  Runaway
+                </option>
+
+                <option value="Events">
+                  Events
+                </option>
+
+                <option value="Collaborations">
+                  Collaborations
+                </option>
+
+                <option value="Other">
+                  Other
+                </option>
+
+              </select>
+
+            </div>
+
+          </div>
+
+
+          <!-- SUBMIT BUTTON -->
+          <button class="booking-submit" type="submit">
+
+            <span class="submit-text">Send Enquiry</span>
+            <span>↗</span>
+
+          </button>
+
+
+          <!-- STATUS MESSAGE -->
+          <p
+            class="booking-status"
+            id="bookingStatus"
+            aria-live="polite">
+
+            Your details will only be used for this booking enquiry.
+
+          </p>
+
+        </form>
+
+      </div>
+
+
+
+      <!-- IMAGE SIDE -->
+      <div class="booking-card-image">
+
+        <img
+          src="assets/images/IMG_0330.JPG.jpeg"
+          alt="Himesh Gautam fashion portrait">
+
+        <div class="booking-photo-shade"></div>
+
+        <div class="booking-photo-text">
+
+          <span>HIMESH GAUTAM</span>
+
+          <h2>
+            Beyond<br>
+            <em>the ordinary.</em>
+          </h2>
+
+          <p>MODEL · FASHION · EDITORIAL</p>
+
+        </div>
+
+        <div class="booking-photo-index">
+          PORTFOLIO / 2026
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- BOTTOM NOTE -->
+    <div class="booking-bottom-note">
+
+      <span>AVAILABLE FOR SELECT PROJECTS</span>
+      <span>SAHARANPUR · INDIA</span>
+
+    </div>
 
   </main>
-  <footer><a class="brand" href="index.html">H<span>G</span></a><span>© 2026 — MODEL PORTFOLIO</span><a href="index.html">BACK TO HOME ↑</a></footer>
+
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <a class="brand" href="index.html">H<span>G</span></a>
+
+    <span>© 2026 — MODEL PORTFOLIO</span>
+
+    <a href="index.html">BACK TO HOME ↑</a>
+
+  </footer>
+
+
+
+  <!-- EXISTING WEBSITE SCRIPT -->
   <script src="script.js"></script>
+
+
+  <!-- WEB3FORMS SUBMISSION SCRIPT -->
+  <script>
+
+    const bookingForm = document.getElementById("customBookingForm");
+    const bookingStatus = document.getElementById("bookingStatus");
+
+    bookingForm.addEventListener("submit", async function(event) {
+
+      event.preventDefault();
+
+      const submitButton = bookingForm.querySelector(".booking-submit");
+      const submitText = submitButton.querySelector(".submit-text");
+
+      const originalText = submitText.textContent;
+
+      submitButton.disabled = true;
+      submitText.textContent = "Sending...";
+
+      bookingStatus.textContent = "Please wait, submitting your enquiry...";
+
+      try {
+
+        const formData = new FormData(bookingForm);
+
+        const response = await fetch(
+          "https://api.web3forms.com/submit",
+          {
+            method: "POST",
+            body: formData
+          }
+        );
+
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+
+          bookingStatus.textContent =
+            "Thank you! Your booking enquiry has been submitted successfully.";
+
+          bookingForm.reset();
+
+        } else {
+
+          bookingStatus.textContent =
+            result.message || "Submission failed. Please try again.";
+
+        }
+
+      } catch (error) {
+
+        bookingStatus.textContent =
+          "Network error. Please check your internet connection and try again.";
+
+      } finally {
+
+        submitButton.disabled = false;
+        submitText.textContent = originalText;
+
+      }
+
+    });
+
+  </script>
+
 </body>
 </html>
