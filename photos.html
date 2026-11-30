@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f7f4">
+  <title>Photos | Model Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+  <div class="page-noise"></div>
+  <header class="site-header">
+  <a class="brand" href="index.html">H<span>G</span></a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="photos.html" data-page="photos.html">Photos</a>
+    <a href="runway.html" data-page="runway.html">Runway</a>
+    <a href="achievements.html" data-page="achievements.html">Measurements</a>
+    <a href="bookings.html" data-page="bookings.html">Bookings</a>
+  </nav>
+  <a class="header-cta" href="bookings.html">Let's work <span>↗</span></a>
+</header>
+  <main>
+    
+<section class="page-hero section">
+  <p class="eyebrow">Visual diary / 01</p><h1>In the <em>frame.</em></h1>
+  <p class="page-intro">Portraits, editorials and moments in style — a collection of selected work.</p>
+</section>
+<section class="section gallery-section">
+  <div class="gallery-toolbar">
+    <div class="gallery-count"><b id="photoCount">06</b> / SELECTED PHOTOS</div>
+    <label class="upload-button" for="photoUpload"><span>＋</span> Add photos</label>
+    <input id="photoUpload" type="file" accept="image/*" multiple hidden>
+  </div>
+  <div class="photo-grid" id="photoGrid">
+    <figure class="photo-card tall tilt-card"><img src="assets\images\IMG_0330.JPG.jpeg" alt="Editorial portrait"><figcaption><span>01 / PORTRAIT</span><b>Quiet confidence</b></figcaption></figure>
+    <figure class="photo-card tilt-card"><img src="assets\images\IMG_0543.JPG.jpeg" alt="Fashion look"><figcaption><span>02 / EDITORIAL</span><b>Modern muse</b></figcaption></figure>
+    <figure class="photo-card tilt-card"><img src="assets\images\IMG_0809.JPG.jpeg" alt="Fashion editorial"><figcaption><span>03 / FASHION</span><b>Shape & silhouette</b></figcaption></figure>
+    <figure class="photo-card tilt-card"><img src="assets\images\IMG_9746.JPG.jpeg" alt="Fashion look"><figcaption><span>04 / CAMPAIGN</span><b>City stories</b></figcaption></figure>
+    <figure class="photo-card tall tilt-card"><img src="assets\images\IMG_0808.JPG.jpeg" alt="Fashion styling"><figcaption><span>05 / STYLE</span><b>Details matter</b></figcaption></figure>
+    <figure class="photo-card tilt-card"><img src="assets\images\IMG_1450.JPG.jpeg" alt="Model portrait"><figcaption><span>06 / PORTRAIT</span><b>Own your moment</b></figcaption></figure>
+  </div>
+  <p class="upload-hint">Select multiple images from your device. New images appear with a 3D entrance animation. This demo keeps added photos in the current page session only.</p>
+</section>
+
+  </main>
+  <footer><a class="brand" href="index.html">H<span>G</span></a><span>© 2026 — MODEL PORTFOLIO</span><a href="index.html">BACK TO HOME ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

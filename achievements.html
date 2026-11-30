@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+
+<title>Measurements | Himesh Gautam</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* ===================================
+   LUXURY WHITE MODEL MEASUREMENTS
+=================================== */
+
+body.measurements-page {
+  background: #fff !important;
+  color: #171717;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.measurements-page .page-noise {
+  display: none !important;
+}
+
+.measurements-page .site-header {
+  background: #fff !important;
+  border-bottom: 1px solid #ededed;
+}
+
+.measurements-main {
+  width: 100%;
+  max-width: 1450px;
+  margin: auto;
+  padding: 0 7%;
+}
+
+/* MAIN TITLE */
+
+.measurement-heading {
+  text-align: center;
+  padding: 65px 0 45px;
+  border-bottom: 1px solid #ededed;
+}
+
+.measurement-heading .eyebrow {
+  display: none !important;
+}
+
+.measurement-heading h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 7vw, 86px);
+  font-weight: 500;
+  letter-spacing: -3px;
+  line-height: 1;
+  margin: 0;
+  color: #171717;
+}
+
+.measurement-heading h1 em {
+  font-weight: 500;
+}
+
+.measurement-heading .subtitle {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #999;
+  margin-top: 20px;
+  text-transform: uppercase;
+}
+
+/* PROFILE LAYOUT */
+
+.measurement-profile {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 6%;
+  align-items: start;
+  padding: 55px 0 85px;
+}
+
+/* LARGE FULL MODEL PHOTO */
+
+.measurement-visual {
+  width: 100%;
+  height: 680px;
+  min-height: 680px;
+  background: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.measurement-visual img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  position: absolute;
+  inset: 0;
+  object-fit: contain !important;
+  object-position: center top !important;
+  transform: none !important;
+  transition: transform .7s ease;
+}
+
+.measurement-visual:hover img {
+  transform: scale(1.025) !important;
+}
+
+.visual-index {
+  display: none !important;
+}
+
+/* NAME AND DETAILS */
+
+.measurement-details {
+  width: 100%;
+  min-width: 0;
+  padding: 35px 0 0;
+  text-align: left !important;
+  display: block;
+}
+
+.profile-label,
+.profile-role {
+  display: none !important;
+}
+
+.profile-name {
+  display: block;
+  width: 100%;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 5.5vw, 78px);
+  line-height: .98;
+  font-weight: 500;
+  letter-spacing: -3px;
+  text-align: left !important;
+  margin: 0 0 45px !important;
+  padding: 0;
+  color: #151515;
+}
+
+/* TOP MEASUREMENTS */
+
+.primary-measurements {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #e6e6e6;
+  border-left: 1px solid #e6e6e6;
+}
+
+.primary-item {
+  padding: 27px 20px;
+  border-right: 1px solid #e6e6e6;
+  border-bottom: 1px solid #e6e6e6;
+  transition: background .3s ease;
+}
+
+.primary-item:hover {
+  background: #fafafa;
+}
+
+.primary-item span {
+  display: block;
+  color: #999;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.primary-item strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  line-height: 1;
+  font-weight: 500;
+}
+
+.primary-item small {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  color: #999;
+  margin-left: 5px;
+}
+
+/* SECTION HEADINGS */
+
+.measurement-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.measurement-section-head span {
+  color: #999;
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.measurement-section-head h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 4vw, 52px);
+  font-weight: 500;
+  letter-spacing: -1px;
+  margin: 12px 0 0;
+}
+
+.measurement-section-head p {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #999;
+}
+
+/* BODY DIMENSIONS */
+
+.body-measurement-section {
+  padding: 65px 0 80px;
+  border-top: 1px solid #e8e8e8;
+}
+
+.body-measurement-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #e6e6e6;
+  border-left: 1px solid #e6e6e6;
+}
+
+.body-measurement-item {
+  min-height: 145px;
+  padding: 25px;
+  border-right: 1px solid #e6e6e6;
+  border-bottom: 1px solid #e6e6e6;
+  transition: background .3s ease;
+}
+
+.body-measurement-item:hover {
+  background: #fafafa;
+}
+
+.body-measurement-item span {
+  display: block;
+  font-size: 9px;
+  color: #999;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.body-measurement-item strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 500;
+}
+
+.body-measurement-item small {
+  color: #999;
+  font-size: 11px;
+  margin-left: 5px;
+}
+
+/* TAILORING */
+
+.tailoring-section {
+  padding: 65px 0 80px;
+  border-top: 1px solid #e8e8e8;
+}
+
+.tailoring-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #e6e6e6;
+  border-left: 1px solid #e6e6e6;
+}
+
+.tailoring-item {
+  padding: 25px;
+  border-right: 1px solid #e6e6e6;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.tailoring-item span {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #999;
+  text-transform: uppercase;
+  margin-bottom: 13px;
+}
+
+.tailoring-item strong {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+/* CASTING */
+
+.casting-section {
+  padding: 65px 0;
+  border-top: 1px solid #e8e8e8;
+}
+
+.casting-details {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.casting-item span {
+  display: block;
+  color: #999;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.casting-item strong {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* BOTTOM */
+
+.measurement-footer-note {
+  text-align: center;
+  padding: 65px 0;
+  border-top: 1px solid #e8e8e8;
+}
+
+.measurement-footer-note h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 5vw, 58px);
+  font-weight: 500;
+  margin: 0 0 15px;
+}
+
+.measurement-footer-note p {
+  font-size: 9px;
+  color: #999;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.measurements-page footer {
+  background: #fff !important;
+  border-top: 1px solid #e8e8e8;
+}
+
+/* REVEAL ANIMATION */
+
+.measure-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.measure-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* TABLET */
+
+@media(max-width: 850px) {
+  .measurements-main {
+    padding: 0 5%;
+  }
+
+  .measurement-profile {
+    grid-template-columns: 1fr .95fr;
+    gap: 4%;
+  }
+
+  .measurement-visual {
+    height: 570px;
+    min-height: 570px;
+  }
+
+  .measurement-details {
+    padding-top: 25px;
+  }
+
+  .profile-name {
+    font-size: clamp(40px, 6vw, 58px);
+    margin-bottom: 30px !important;
+  }
+
+  .primary-item {
+    padding: 20px 13px;
+  }
+
+  .primary-item strong {
+    font-size: 32px;
+  }
+}
+
+/* MOBILE — KEEP PHOTO AND TEXT SIDE BY SIDE */
+
+@media(max-width: 600px) {
+
+  .measurements-main {
+    padding: 0 4%;
+  }
+
+  .measurement-heading {
+    padding: 48px 0 30px;
+  }
+
+  .measurement-heading h1 {
+    font-size: clamp(43px, 10vw, 60px);
+    letter-spacing: -2px;
+  }
+
+  .measurement-heading .subtitle {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .measurement-profile {
+    display: grid !important;
+    grid-template-columns: 1.05fr .95fr !important;
+    gap: 12px !important;
+    align-items: start !important;
+    padding: 35px 0 55px;
+  }
+
+  .measurement-visual {
+    height: 440px !important;
+    min-height: 440px !important;
+    width: 100%;
+    background: #fff;
+  }
+
+  .measurement-visual img {
+    object-fit: contain !important;
+    object-position: center top !important;
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .measurement-details {
+    width: 100%;
+    min-width: 0;
+    padding: 8px 0 0 !important;
+    text-align: left !important;
+  }
+
+  .profile-name {
+    font-size: clamp(29px, 7.5vw, 42px) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -1.5px !important;
+    text-align: left !important;
+    margin: 0 0 25px !important;
+    width: 100%;
+  }
+
+  .primary-measurements {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .primary-item {
+    padding: 14px 8px;
+    min-width: 0;
+  }
+
+  .primary-item span {
+    font-size: 7px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+
+  .primary-item strong {
+    font-size: clamp(21px, 6vw, 28px);
+  }
+
+  .primary-item small {
+    font-size: 8px;
+    margin-left: 2px;
+  }
+
+  .measurement-section-head {
+    display: block;
+  }
+
+  .measurement-section-head p {
+    margin-top: 15px;
+  }
+
+  .body-measurement-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .body-measurement-item {
+    min-height: 115px;
+    padding: 17px 12px;
+  }
+
+  .body-measurement-item span {
+    font-size: 8px;
+    letter-spacing: 1px;
+    margin-bottom: 17px;
+  }
+
+  .body-measurement-item strong {
+    font-size: 29px;
+  }
+
+  .tailoring-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tailoring-item {
+    padding: 18px 12px;
+  }
+
+  .tailoring-item span {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .tailoring-item strong {
+    font-size: 14px;
+  }
+
+  .casting-details {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 28px;
+  }
+
+  .measurement-footer-note {
+    padding: 45px 0;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  .measure-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+</style>
+</head>
+
+<body class="measurements-page">
+
+<div class="page-noise"></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html">H<span>G</span></a>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="photos.html" data-page="photos.html">Photos</a>
+    <a href="runway.html" data-page="runway.html">Runway</a>
+    <a href="achievements.html" data-page="achievements.html">Measurements</a>
+    <a href="bookings.html" data-page="bookings.html">Bookings</a>
+  </nav>
+
+  <a class="header-cta" href="bookings.html">Let's work <span>↗</span></a>
+</header>
+
+<main class="measurements-main">
+
+  <section class="measurement-heading measure-reveal">
+    <p class="eyebrow">HIMESH GAUTAM / MODEL PROFILE</p>
+    <h1>The Perfect <em>Fit.</em></h1>
+    <p class="subtitle">Measurements &amp; Professional Details</p>
+  </section>
+
+  <section class="measurement-profile">
+
+    <div class="measurement-visual measure-reveal">
+      <img src="hero-model.png" alt="Himesh Gautam full model photograph">
+    </div>
+
+    <div class="measurement-details measure-reveal">
+
+      <h2 class="profile-name">Himesh<br>Gautam.</h2>
+
+      <div class="primary-measurements">
+
+        <div class="primary-item">
+          <span>Height</span>
+          <strong>180<small>cm</small></strong>
+        </div>
+
+        <div class="primary-item">
+          <span>Weight</span>
+          <strong>70<small>kg</small></strong>
+        </div>
+
+        <div class="primary-item">
+          <span>Age</span>
+          <strong>--</strong>
+        </div>
+
+        <div class="primary-item">
+          <span>Build</span>
+          <strong>--</strong>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <section class="body-measurement-section measure-reveal">
+
+    <div class="measurement-section-head">
+      <div>
+        <span>02 / BODY DIMENSIONS</span>
+        <h2>Body Measurements.</h2>
+      </div>
+      <p>ALL MEASUREMENTS IN CM</p>
+    </div>
+
+    <div class="body-measurement-grid">
+
+      <div class="body-measurement-item">
+        <span>Chest</span><strong>--</strong><small>cm</small>
+      </div>
+
+      <div class="body-measurement-item">
+        <span>Waist</span><strong>--</strong><small>cm</small>
+      </div>
+
+      <div class="body-measurement-item">
+        <span>Hips</span><strong>--</strong><small>cm</small>
+      </div>
+
+      <div class="body-measurement-item">
+        <span>Shoulder</span><strong>--</strong><small>cm</small>
+      </div>
+
+      <div class="body-measurement-item">
+        <span>Neck</span><strong>--</strong><small>cm</small>
+      </div>
+
+      <div class="body-measurement-item">
+        <span>Inseam</span><strong>--</strong><small>cm</small>
+      </div>
+
+      <div class="body-measurement-item">
+        <span>Sleeve Length</span><strong>--</strong><small>cm</small>
+      </div>
+
+      <div class="body-measurement-item">
+        <span>Outseam</span><strong>--</strong><small>cm</small>
+      </div>
+
+      <div class="body-measurement-item">
+        <span>Thigh</span><strong>--</strong><small>cm</small>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="tailoring-section measure-reveal">
+
+    <div class="measurement-section-head">
+      <div>
+        <span>03 / WARDROBE SPECIFICATIONS</span>
+        <h2>Tailoring &amp; Fit.</h2>
+      </div>
+      <p>GARMENT SIZES</p>
+    </div>
+
+    <div class="tailoring-grid">
+
+      <div class="tailoring-item">
+        <span>Shirt</span><strong>--</strong>
+      </div>
+
+      <div class="tailoring-item">
+        <span>T-Shirt</span><strong>--</strong>
+      </div>
+
+      <div class="tailoring-item">
+        <span>Blazer</span><strong>--</strong>
+      </div>
+
+      <div class="tailoring-item">
+        <span>Trousers</span><strong>--</strong>
+      </div>
+
+      <div class="tailoring-item">
+        <span>Collar</span><strong>--</strong>
+      </div>
+
+      <div class="tailoring-item">
+        <span>Shoe Size</span><strong>--</strong>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="casting-section measure-reveal">
+
+    <div class="measurement-section-head">
+      <div>
+        <span>04 / CASTING INFORMATION</span>
+        <h2>Model Details.</h2>
+      </div>
+    </div>
+
+    <div class="casting-details">
+
+      <div class="casting-item">
+        <span>Hair</span><strong>--</strong>
+      </div>
+
+      <div class="casting-item">
+        <span>Eyes</span><strong>--</strong>
+      </div>
+
+      <div class="casting-item">
+        <span>Skin Tone</span><strong>--</strong>
+      </div>
+
+      <div class="casting-item">
+        <span>Location</span><strong>India</strong>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="measurement-footer-note measure-reveal">
+    <h2>Made to be <em>remembered.</em></h2>
+    <p>For bookings, collaborations &amp; enquiries</p>
+  </section>
+
+</main>
+
+<footer>
+  <a class="brand" href="index.html">H<span>G</span></a>
+  <span>© 2026 — MODEL PORTFOLIO</span>
+  <a href="index.html">BACK TO HOME ↑</a>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const items = document.querySelectorAll(".measure-reveal");
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+
+    items.forEach(item => observer.observe(item));
+  } else {
+    items.forEach(item => item.classList.add("visible"));
+  }
+});
+</script>
+
+</body>
+</html>
